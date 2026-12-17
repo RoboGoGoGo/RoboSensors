@@ -287,6 +287,271 @@
           "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721"
         }
       ]
+    },
+    {
+      "project": "OpenEB",
+      "category": "Event-based sensing",
+      "repository": "https://github.com/Prophesee-AI/openeb",
+      "sourceRevision": "9003b5416676e78ba994d912087486cfa94fae73",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Prophesee-AI/openeb/blob/9003b5416676e78ba994d912087486cfa94fae73/README.md",
+          "sha256": "1808e748714856577a9afe0354ac71705631e111e00d4c2a1e2e48bde4164e59"
+        },
+        {
+          "path": "licensing/LICENSE_OPEN",
+          "url": "https://github.com/Prophesee-AI/openeb/blob/9003b5416676e78ba994d912087486cfa94fae73/licensing/LICENSE_OPEN",
+          "sha256": "ab1119dedc6ca90aef94f95ad78b10580cca0a1de76e3ca3052b166be8399f03"
+        },
+        {
+          "path": "licensing/OPEN_SOURCE_3RDPARTY_NOTICES",
+          "url": "https://github.com/Prophesee-AI/openeb/blob/9003b5416676e78ba994d912087486cfa94fae73/licensing/OPEN_SOURCE_3RDPARTY_NOTICES",
+          "sha256": "26c2f72cce8e0bc53779cff8a0cd88dd6014e6561b25b5b294f389f5a8c30d2a"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ZED ROS 2 wrapper",
+      "category": "Camera driver integration",
+      "repository": "https://github.com/stereolabs/zed-ros2-wrapper",
+      "sourceRevision": "69ad6fc06f331c7db6ec2338f27d12f340b2562d",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/stereolabs/zed-ros2-wrapper/blob/69ad6fc06f331c7db6ec2338f27d12f340b2562d/README.md",
+          "sha256": "b73d0196a990a11bb799ee4a1536d7ff75a6880aad9945b5c48dac3bd0f412f6"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/stereolabs/zed-ros2-wrapper/blob/69ad6fc06f331c7db6ec2338f27d12f340b2562d/LICENSE",
+          "sha256": "a427e18c20d55e736c7889b3f5e4b3e3babb1b4e5d49ee792e8a1932b9ee31c5"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "RealSense ROS",
+      "category": "Camera driver integration",
+      "repository": "https://github.com/realsenseai/realsense-ros",
+      "sourceRevision": "960306819f45006ca3f903aa046bed32c509679a",
+      "defaultBranch": "ros2-master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/README.md",
+          "sha256": "e25d2c8dbe8bffc735372e9d2156a59c632b8cbdc4e8163a41f6eec0622d3d5f"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/realsenseai/realsense-ros/blob/960306819f45006ca3f903aa046bed32c509679a/LICENSE",
+          "sha256": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "DepthAI ROS",
+      "category": "Camera driver integration",
+      "repository": "https://github.com/luxonis/depthai-ros",
+      "sourceRevision": "303255b4d613cfac767aeeb23c6f86dc278bfc84",
+      "defaultBranch": "develop",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/luxonis/depthai-ros/blob/303255b4d613cfac767aeeb23c6f86dc278bfc84/README.md",
+          "sha256": "85c78aac18ce810f72b82561fd57a9ee6654a1180374f2139dabe315d93fdb96"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/luxonis/depthai-ros/blob/303255b4d613cfac767aeeb23c6f86dc278bfc84/LICENSE",
+          "sha256": "5fe6d4ec2aa4e228142ee71084d1c8bfea474238fee8d49bd10e8cbd0b44ace1"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "USB camera ROS driver",
+      "category": "Camera driver integration",
+      "repository": "https://github.com/ros-drivers/usb_cam",
+      "sourceRevision": "772b25f4e2e8f94f54501a32d36c3bffca56141d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-drivers/usb_cam/blob/772b25f4e2e8f94f54501a32d36c3bffca56141d/README.md",
+          "sha256": "dc37d051eb8942ba48109704289c617410c08a75a68000ef09572c57e0fc6d5c"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-drivers/usb_cam/blob/772b25f4e2e8f94f54501a32d36c3bffca56141d/LICENSE",
+          "sha256": "ae42f8149e6911748be854d45baf96740dee6d721f20eba8c93a449e3b1b3dd9"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "FLIR Spinnaker ROS drivers",
+      "category": "Camera driver integration",
+      "repository": "https://github.com/ros-drivers/flir_camera_driver",
+      "sourceRevision": "79d1429c0bae1cb4ce49f2e74252ebb32c219d1e",
+      "defaultBranch": "humble-devel",
+      "files": [
+        {
+          "path": "README.rst",
+          "url": "https://github.com/ros-drivers/flir_camera_driver/blob/79d1429c0bae1cb4ce49f2e74252ebb32c219d1e/README.rst",
+          "sha256": "3161f66a61b9ed68303607f1dbdce1c7bdcc69c42f8ea1c2051a07a579ebcf5d"
+        },
+        {
+          "path": "spinnaker_camera_driver/LICENSE",
+          "url": "https://github.com/ros-drivers/flir_camera_driver/blob/79d1429c0bae1cb4ce49f2e74252ebb32c219d1e/spinnaker_camera_driver/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "doc/index.rst",
+          "url": "https://github.com/ros-drivers/flir_camera_driver/blob/79d1429c0bae1cb4ce49f2e74252ebb32c219d1e/doc/index.rst",
+          "sha256": "747d0dd71c04d2ea3b8049b58b817a245c0a7b6dafef77a5f998b146e9e6bf3f"
+        },
+        {
+          "path": "spinnaker_camera_driver/package.xml",
+          "url": "https://github.com/ros-drivers/flir_camera_driver/blob/79d1429c0bae1cb4ce49f2e74252ebb32c219d1e/spinnaker_camera_driver/package.xml",
+          "sha256": "91fa7350aec11433263518017bd97035dece9f28ad9d0fccdea9bbe0597c0cc5"
+        },
+        {
+          "path": "spinnaker_synchronized_camera_driver/LICENSE",
+          "url": "https://github.com/ros-drivers/flir_camera_driver/blob/79d1429c0bae1cb4ce49f2e74252ebb32c219d1e/spinnaker_synchronized_camera_driver/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Livox ROS Driver 2",
+      "category": "Scanning lidar interfaces",
+      "repository": "https://github.com/Livox-SDK/livox_ros_driver2",
+      "sourceRevision": "21445540f0d100dc86a7e6df312dd70bbdb4afdf",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Livox-SDK/livox_ros_driver2/blob/21445540f0d100dc86a7e6df312dd70bbdb4afdf/README.md",
+          "sha256": "51f30ec2fdf671112d88dfb3036b3502b67c7f76fb837af6b95439ef9892f3ca"
+        },
+        {
+          "path": "LICENSE.txt",
+          "url": "https://github.com/Livox-SDK/livox_ros_driver2/blob/21445540f0d100dc86a7e6df312dd70bbdb4afdf/LICENSE.txt",
+          "sha256": "5d965fd1439196751d5ccad8064a51dafdb2d88548174bb5516d393c7a4c0717"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "SLAMTEC SL Lidar ROS 2",
+      "category": "Scanning lidar interfaces",
+      "repository": "https://github.com/Slamtec/sllidar_ros2",
+      "sourceRevision": "34300099fadfc772965962dec837bf436706188f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Slamtec/sllidar_ros2/blob/34300099fadfc772965962dec837bf436706188f/README.md",
+          "sha256": "b7d957c4a7717a2b2da695437fb160490f704f43ef6b52c3e0e9748266e75038"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Slamtec/sllidar_ros2/blob/34300099fadfc772965962dec837bf436706188f/LICENSE",
+          "sha256": "3475642aaf47837729092f181f151866abb6e63b624cf504a9229d7641d2eaf7"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Hokuyo urg_node",
+      "category": "Scanning lidar interfaces",
+      "repository": "https://github.com/ros-drivers/urg_node",
+      "sourceRevision": "936abce8cd1282eb866c20676e0f34fd031386b9",
+      "defaultBranch": "ros2-devel",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-drivers/urg_node/blob/936abce8cd1282eb866c20676e0f34fd031386b9/README.md",
+          "sha256": "4806dc5542264aaa3f769e309de43609f7fd3a1896862e6c8a65f8e7e2d8bb38"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-drivers/urg_node/blob/936abce8cd1282eb866c20676e0f34fd031386b9/LICENSE",
+          "sha256": "af049c68d92ed13bb1a2f384208a70576a8ea9b6cd36e453df9e6162f4e2b767"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ifm3d",
+      "category": "Depth and vision device interfaces",
+      "repository": "https://github.com/ifm/ifm3d",
+      "sourceRevision": "34b2521fe1d1bf4e888fec9f1b502d8a340087fe",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ifm/ifm3d/blob/34b2521fe1d1bf4e888fec9f1b502d8a340087fe/README.md",
+          "sha256": "6229b57236ef1c232ce24320a0213700ea066074ad5847ff80c411d3317ffc96"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ifm/ifm3d/blob/34b2521fe1d1bf4e888fec9f1b502d8a340087fe/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ROS image_pipeline",
+      "category": "Calibration and state estimation",
+      "repository": "https://github.com/ros-perception/image_pipeline",
+      "sourceRevision": "76cbf97c540fd0e46e23a8aee83894fda50f933a",
+      "defaultBranch": "rolling",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-perception/image_pipeline/blob/76cbf97c540fd0e46e23a8aee83894fda50f933a/README.md",
+          "sha256": "303dace34013eedcbf2ee6e81f964f8b8b4e7ea0a9fe9d7cb8f24d5093d302e3"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-perception/image_pipeline/blob/76cbf97c540fd0e46e23a8aee83894fda50f933a/LICENSE",
+          "sha256": "a58df94f018655744bd07a5db7a4ad6d2b3b25ee84d9a56afe2f86f028fe7ff7"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "AprilTag",
+      "category": "Calibration and state estimation",
+      "repository": "https://github.com/AprilRobotics/apriltag",
+      "sourceRevision": "8948f956fe271014948eeb87f7f9bbc25646fd0a",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AprilRobotics/apriltag/blob/8948f956fe271014948eeb87f7f9bbc25646fd0a/README.md",
+          "sha256": "a4a8a0994f012d31c9364af6d8fe454a2c10a14747434f08584815e1df7c88b2"
+        },
+        {
+          "path": "LICENSE.md",
+          "url": "https://github.com/AprilRobotics/apriltag/blob/8948f956fe271014948eeb87f7f9bbc25646fd0a/LICENSE.md",
+          "sha256": "9b6baf7627d6a4b0f1f79cf72253ddd8ad7ca55a52aa47331c45f2628c910c11"
+        },
+        {
+          "path": "LICENSE.md",
+          "url": "https://github.com/AprilRobotics/apriltag/blob/8948f956fe271014948eeb87f7f9bbc25646fd0a/LICENSE.md",
+          "sha256": "9b6baf7627d6a4b0f1f79cf72253ddd8ad7ca55a52aa47331c45f2628c910c11"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
