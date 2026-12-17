@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "projects": [
+    {
+      "project": "DepthAI Core",
+      "category": "Depth and vision device interfaces",
+      "repository": "https://github.com/luxonis/depthai-core",
+      "sourceRevision": "236a7d4ff5c9ef7e9708fa23c3c9887be1504329",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/luxonis/depthai-core/blob/236a7d4ff5c9ef7e9708fa23c3c9887be1504329/README.md",
+          "sha256": "1d7dee71ae8bdb5d2fa5c54912164f5d185f42ae45b88328efcf0fc83f709b87"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/luxonis/depthai-core/blob/236a7d4ff5c9ef7e9708fa23c3c9887be1504329/LICENSE",
+          "sha256": "5fe6d4ec2aa4e228142ee71084d1c8bfea474238fee8d49bd10e8cbd0b44ace1"
+        }
+      ]
+    },
+    {
+      "project": "RealSense SDK",
+      "category": "Depth and vision device interfaces",
+      "repository": "https://github.com/realsenseai/librealsense",
+      "sourceRevision": "50d06ec64d2c9b3d857ba0a1cb9cd04a38ef2160",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "readme.md",
+          "url": "https://github.com/realsenseai/librealsense/blob/50d06ec64d2c9b3d857ba0a1cb9cd04a38ef2160/readme.md",
+          "sha256": "ce142fde4fd4a54d1c60a8179d2020deb4780444c6f24c0b1cd54ea906ad61d3"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/realsenseai/librealsense/blob/50d06ec64d2c9b3d857ba0a1cb9cd04a38ef2160/LICENSE",
+          "sha256": "c7aa1fdf0e38c4827fef17859ddbfac800b8995f3ec875a06dd23c79135f956d"
+        }
+      ]
+    },
+    {
+      "project": "MicroStrain inertial driver",
+      "category": "Lidar and inertial device interfaces",
+      "repository": "https://github.com/LORD-MicroStrain/microstrain_inertial",
+      "sourceRevision": "03abc2cc392e92b75b0c11fe37521a7c8bbfa703",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LORD-MicroStrain/microstrain_inertial/blob/03abc2cc392e92b75b0c11fe37521a7c8bbfa703/README.md",
+          "sha256": "bf4e9c16f7807363f75a06635abded47653a107547fbf22f4eb779373e4d392c"
+        },
+        {
+          "path": "microstrain_inertial_driver/LICENSE",
+          "url": "https://github.com/LORD-MicroStrain/microstrain_inertial/blob/03abc2cc392e92b75b0c11fe37521a7c8bbfa703/microstrain_inertial_driver/LICENSE",
+          "sha256": "7ffb0f2e55c95810f258ef2b4fe9285bc0ffc98542b4e9a953d12e9f33d1b95f"
+        }
+      ]
+    },
+    {
+      "project": "Ouster ROS",
+      "category": "Lidar and inertial device interfaces",
+      "repository": "https://github.com/ouster-lidar/ouster-ros",
+      "sourceRevision": "bbe9a890012226f7d9354250bbe212852b2443f2",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ouster-lidar/ouster-ros/blob/bbe9a890012226f7d9354250bbe212852b2443f2/README.md",
+          "sha256": "9158e8dfc176b0e8bd76590dc93419b1fe5d3092790ebdd114e7f85718751259"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ouster-lidar/ouster-ros/blob/bbe9a890012226f7d9354250bbe212852b2443f2/LICENSE",
+          "sha256": "e132bcdd1dbf65dae3bd58c4ca6e5e54440192f8637abdc9fd5896763b99baea"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ouster-lidar/ouster-ros/blob/bbe9a890012226f7d9354250bbe212852b2443f2/LICENSE",
+          "sha256": "e132bcdd1dbf65dae3bd58c4ca6e5e54440192f8637abdc9fd5896763b99baea"
+        }
+      ]
+    },
+    {
+      "project": "Velodyne ROS",
+      "category": "Lidar and inertial device interfaces",
+      "repository": "https://github.com/ros-drivers/velodyne",
+      "sourceRevision": "8cdc0f37c8d6df1614bdbc424dd09f40a3c29251",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-drivers/velodyne/blob/8cdc0f37c8d6df1614bdbc424dd09f40a3c29251/README.md",
+          "sha256": "bbf8d3e47fc73caf9c25fd040282dd190704a80334e4457504e4dbf7fe13b5d6"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-drivers/velodyne/blob/8cdc0f37c8d6df1614bdbc424dd09f40a3c29251/LICENSE",
+          "sha256": "ae42f8149e6911748be854d45baf96740dee6d721f20eba8c93a449e3b1b3dd9"
+        }
+      ]
+    },
+    {
+      "project": "ROS Net F/T driver",
+      "category": "Force and torque sensing",
+      "repository": "https://github.com/netft/ros-netft",
+      "sourceRevision": "4f92181ba61ccc530d6424d4d593991720f8cbe8",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/netft/ros-netft/blob/4f92181ba61ccc530d6424d4d593991720f8cbe8/README.md",
+          "sha256": "449b669fca4d3a426ce0cfd19bea3bb5bbb81bfcb4611be7e730185a8265c44d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/netft/ros-netft/blob/4f92181ba61ccc530d6424d4d593991720f8cbe8/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "project": "imu_utils",
+      "category": "Calibration and state estimation",
+      "repository": "https://github.com/gaowenliang/imu_utils",
+      "sourceRevision": "f8a770cc81f8c86e93ee3c94518d2456dc722ad3",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/gaowenliang/imu_utils/blob/f8a770cc81f8c86e93ee3c94518d2456dc722ad3/README.md",
+          "sha256": "bf54fb40467e897de082e4c96b3dc407650c8a457b5cc910eb865bead99dce03"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/gaowenliang/imu_utils/blob/f8a770cc81f8c86e93ee3c94518d2456dc722ad3/LICENSE",
+          "sha256": "56bd2bec5982b139fad820ce78460c02a52a703fbec72697070bc3608ab1afb5"
+        }
+      ]
+    },
+    {
+      "project": "Kalibr",
+      "category": "Calibration and state estimation",
+      "repository": "https://github.com/ethz-asl/kalibr",
+      "sourceRevision": "1f60227442d25e36365ef5f72cd80b9666d73467",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ethz-asl/kalibr/blob/1f60227442d25e36365ef5f72cd80b9666d73467/README.md",
+          "sha256": "e19455ad10f05a8c009db4ddb9cd907c6a50f3d1962c2d21cb746822e6e8e4ee"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ethz-asl/kalibr/blob/1f60227442d25e36365ef5f72cd80b9666d73467/LICENSE",
+          "sha256": "1181b1c28fecb9348995fa731e50e36bbe6255660f7554831f8a87f65c9d5b09"
+        }
+      ]
+    },
+    {
+      "project": "robot_localization",
+      "category": "Calibration and state estimation",
+      "repository": "https://github.com/cra-ros-pkg/robot_localization",
+      "sourceRevision": "b1e373177cc8190f2a424243a73a1023c882140f",
+      "defaultBranch": "rolling-devel",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/cra-ros-pkg/robot_localization/blob/b1e373177cc8190f2a424243a73a1023c882140f/README.md",
+          "sha256": "9f01c81bc4352fad6c59cbefd10dd427bdadcd6b61fa2f70335903bc3fc12dd1"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/cra-ros-pkg/robot_localization/blob/b1e373177cc8190f2a424243a73a1023c882140f/LICENSE",
+          "sha256": "baec7235ef687e028567622e5ef59d5184c70dc03d609039d9ca33ce0695da5a"
+        }
+      ]
+    },
+    {
+      "project": "TACTO",
+      "category": "Simulated tactile sensing",
+      "repository": "https://github.com/facebookresearch/tacto",
+      "sourceRevision": "a21d0c4626d74a546d94859226c2fea348babb6a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/facebookresearch/tacto/blob/a21d0c4626d74a546d94859226c2fea348babb6a/README.md",
+          "sha256": "33f942a542c9464757729a5adb1ab6c0444a3bbfce9d5e55a8c507418a4de578"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/facebookresearch/tacto/blob/a21d0c4626d74a546d94859226c2fea348babb6a/LICENSE",
+          "sha256": "a80c79b8f80e824c8ea0612b7abadb9c92c48673cf0adc20b2a7f43e2b19faa0"
+        }
+      ]
+    },
+    {
+      "project": "GelSight Mini software",
+      "category": "Tactile reconstruction software",
+      "repository": "https://github.com/gelsightinc/gsrobotics",
+      "sourceRevision": "321d6a22da64529138ff10237335038fd8c5189f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/gelsightinc/gsrobotics/blob/321d6a22da64529138ff10237335038fd8c5189f/README.md",
+          "sha256": "53bdb9a6aca4761f9dd00055518aca7d018113c8ec0dd1f46573cd5bf34b0560"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/gelsightinc/gsrobotics/blob/321d6a22da64529138ff10237335038fd8c5189f/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "project": "GelSlim 4.0 depth estimation",
+      "category": "Tactile reconstruction software",
+      "repository": "https://github.com/MMintLab/gelslim_depth",
+      "sourceRevision": "1f0631bc444f2de37ffce0d09eea863df2690990",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/MMintLab/gelslim_depth/blob/1f0631bc444f2de37ffce0d09eea863df2690990/README.md",
+          "sha256": "8e6c2532476e0a13aa1887011cc311b707943089ae0e7085255874ca8ddced38"
+        }
+      ]
+    },
+    {
+      "project": "DIGIT 360",
+      "category": "Tactile devices with noncommercial terms",
+      "repository": "https://github.com/facebookresearch/digit360",
+      "sourceRevision": "b78b6b9181a11bc3699da995c5085968b9d75cb7",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/facebookresearch/digit360/blob/b78b6b9181a11bc3699da995c5085968b9d75cb7/README.md",
+          "sha256": "4ea81317c0c0874399a6d017bc23f1dd509288a9c579804a620acdfb8b716888"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/facebookresearch/digit360/blob/b78b6b9181a11bc3699da995c5085968b9d75cb7/LICENSE",
+          "sha256": "bc8f60ee50544b2dd70b4bc90e22de503aa23b317d284046a479811f2e06f396"
+        }
+      ]
+    },
+    {
+      "project": "DIGIT interface",
+      "category": "Tactile devices with noncommercial terms",
+      "repository": "https://github.com/facebookresearch/digit-interface",
+      "sourceRevision": "87a28bbf2beee8008a5308e9a12d72e1bc4fefb9",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/facebookresearch/digit-interface/blob/87a28bbf2beee8008a5308e9a12d72e1bc4fefb9/README.md",
+          "sha256": "480040718b22f2a54e4c351dedfe986847d4f21ae79fbc8ccb76be23d60862f0"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/facebookresearch/digit-interface/blob/87a28bbf2beee8008a5308e9a12d72e1bc4fefb9/LICENSE",
+          "sha256": "4b531055125dcda36059651634bdb424ad2612f4759b3d2067a731d2823d1cdc"
+        }
+      ]
+    },
+    {
+      "project": "GelSlim 3.0",
+      "category": "Tactile devices with noncommercial terms",
+      "repository": "https://github.com/mcubelab/gelslim",
+      "sourceRevision": "51953e685e923c0c1f6e24ff031f22bb49b4bf19",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/mcubelab/gelslim/blob/51953e685e923c0c1f6e24ff031f22bb49b4bf19/README.md",
+          "sha256": "989c2e4e3d145d67ac47afe644cbb64c096ad4661cf07cf2eb9d6c3efb275ce7"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/mcubelab/gelslim/blob/51953e685e923c0c1f6e24ff031f22bb49b4bf19/LICENSE",
+          "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721"
+        }
+      ]
+    }
+  ]
+}
